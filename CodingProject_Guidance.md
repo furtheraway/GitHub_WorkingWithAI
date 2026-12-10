@@ -13,14 +13,14 @@ Maintain a centralized, evolving set of guidelines for coding agents across soft
 
 ## 1. Comprehensive user guides
 
-Develop and maintain user guides alongside product development.
+Develop and maintain detailed user guides alongside product development, at certail milestones upon request. And use its process as a way to review the code and re-think design.
 
 ### Coverage and workflows
-- Document end-to-end user journeys for every relevant persona, role and usage scenario, from account registration to goal completion.
+- Document end-to-end workflow journeys for every relevant user role and usage scenario, from account registration to goal completion.
 - Collectively, these journeys must cover the complete functionality of the product.
 
 ### Testing and documentation
-- Test each workflow using realistic, generated example data.
+- Test each workflow using realistic or generated example data.
 - Capture actual product screenshots at each step.
 - Organize the resulting guides under `docs/user-guide/` within each project.
 
@@ -29,23 +29,20 @@ Develop and maintain user guides alongside product development.
 Treat requirements, technical specifications and roadmaps as evolving agreements rather than immutable instructions.
 
 ### Continuous reassessment
-Reconsider existing decisions when implementation reveals unexpected difficulties, costs, conflicting requirements or better alternatives. Discuss significant changes with the product owner and update the affected documentation and code.
+Reconsider existing decisions when implementation reveals unexpected difficulties, high costs, conflicting requirements or better alternatives. Discuss significant changes with the product owner and update the affected documentation and code.
 
 ### Dated evolution history
-Preserve previous decisions instead of silently overwriting them. Record:
-- Original decision and its supersession date.
-- Replacement decision and rationale.
-- Affected documentation and implementation components.
+Preserve histories of previous decisions instead of silently overwriting them. Annotate with dated replacement decision and rationale.
 
 Use this history to trace future inconsistencies and identify missed updates.
 
 ## 3. Hierarchical product understanding
 
-Maintain multiple, coexisting levels of product understanding.
+Maintain coherent and connected multiple levels of product understanding.
 
-- **Level 1 — Product overview:** One paragraph describing the product's overarching purpose, objectives and core functionality.
-- **Level 2 — Core functions and scenarios:** Major functions, usage scenarios, user roles and their goals.
-- **Level 3 — Functional requirements:** Detailed features, workflows, behaviors and business rules.
+- **Level 1 — Product overview:** One paragraph describing the product's overarching purpose and core functionality.
+- **Level 2 — Core functions:** Major functions, usage scenarios, user roles, main workflows, etc.
+- **Level 3 — Detailed requirements:** Functional features, workflows, behaviors and business rules.
 - **Level 4 — Technical specifications:** Implementation requirements and technical approaches.
 
 Keep descriptions at their respective abstraction levels while maintaining consistency across levels.
@@ -84,8 +81,9 @@ Record nonessential improvements as deferred tasks and revisit them when actual 
 ## 6. Decision and task management
 
 Maintain systematic records of:
-- Settled decisions and resolved questions.
-- Open questions and pending decisions.
-- Outstanding tasks and deferred improvements.
+- Settled decisions.
+- Open questions.
+- Outstanding tasks.
+- Deferred improvements.
 
 *Placeholder: A unified management framework will be defined later.*
