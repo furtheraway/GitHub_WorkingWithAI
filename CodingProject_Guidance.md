@@ -17,7 +17,7 @@ Develop and maintain detailed user guides alongside product development, at cert
 
 ### Coverage and workflows
 - Document end-to-end workflows for every relevant user role and usage scenario, from account registration to goal completion.
-- Collectively, these workflows must cover the complete functionality of the product.
+- Collectively, these workflows must cover the complete product functionality.
 
 ### Testing and documentation
 - Test each workflow using realistic or generated example data.
@@ -26,7 +26,7 @@ Develop and maintain detailed user guides alongside product development, at cert
 
 ## 2. Living and traceable specifications
 
-Treat requirements, technical specifications and roadmaps as evolving agreements rather than immutable instructions.
+Treat requirements, technical specifications and roadmaps as evolving agreements.
 
 ### Continuous reassessment
 Reconsider existing decisions when implementation reveals unexpected difficulties, high costs, conflicting requirements or better alternatives. Discuss significant changes with the product owner and update the affected documentation and code.
@@ -72,7 +72,7 @@ Prefer simpler solutions that deliver comparable value.
 Treat greenfield projects as products intended for market launch, not disposable prototypes.
 
 Implement essential functionality, reliability, security and maintainability, but avoid premature optimization for:
-- Hundreds of thousands of users.
+- Large-scale production workloads.
 - Extreme performance demands.
 - Highly unlikely attacks and exceptional hazard scenarios.
 
