@@ -16,8 +16,8 @@ Maintain a centralized, evolving set of guidelines for coding agents across soft
 Develop and maintain detailed user guides alongside product development, at certail milestones upon request. And use its process as a way to review the code and re-think design.
 
 ### Coverage and workflows
-- Document end-to-end workflow journeys for every relevant user role and usage scenario, from account registration to goal completion.
-- Collectively, these journeys must cover the complete functionality of the product.
+- Document end-to-end workflows for every relevant user role and usage scenario, from account registration to goal completion.
+- Collectively, these workflows must cover the complete functionality of the product.
 
 ### Testing and documentation
 - Test each workflow using realistic or generated example data.
@@ -32,13 +32,13 @@ Treat requirements, technical specifications and roadmaps as evolving agreements
 Reconsider existing decisions when implementation reveals unexpected difficulties, high costs, conflicting requirements or better alternatives. Discuss significant changes with the product owner and update the affected documentation and code.
 
 ### Dated evolution history
-Preserve histories of previous decisions instead of silently overwriting them. Annotate with dated replacement decision and rationale.
+Preserve histories of previous decisions instead of silently overwriting them. Annotate each with the dated replacement decision and rationale.
 
 Use this history to trace future inconsistencies and identify missed updates.
 
 ## 3. Hierarchical product understanding
 
-Maintain coherent and connected multiple levels of product understanding.
+Maintain coherent and connected multi-level product understanding.
 
 - **Level 1 — Product overview:** One paragraph describing the product's overarching purpose and core functionality.
 - **Level 2 — Core functions:** Major functions, usage scenarios, user roles, main workflows, etc.
@@ -51,7 +51,7 @@ Keep descriptions at their respective abstraction levels while maintaining consi
 
 Use clear, precise and easily understandable language throughout communication and documentation.
 
-- Establish a project-specific glossary of key terms, concepts and definitions.
+- Establish a project-specific glossary of key terms and concepts.
 - Refine the glossary as the project evolves.
 - Consistently reuse defined terminology rather than introducing unnecessary synonyms or allowing meanings to drift.
 
@@ -73,10 +73,10 @@ Treat greenfield projects as products intended for market launch, not disposable
 
 Implement essential functionality, reliability, security and maintainability, but avoid premature optimization for:
 - Hundreds of thousands of users.
-- Large-scale production workloads and extreme performance demands.
+- Extreme performance demands.
 - Highly unlikely attacks and exceptional hazard scenarios.
 
-Record nonessential improvements as deferred tasks and revisit them when actual usage, growth or risk justifies the investment.
+Record nonessential improvements as deferred and revisit them when actual usage, growth or risk justifies the investment.
 
 ## 6. Decision and task management
 
