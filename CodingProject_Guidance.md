@@ -1,19 +1,8 @@
-# Coding Agent Guide
 
-*Working draft v0.4 — December 9, 2026*
-
-## Purpose and setup
-
-Maintain a centralized, evolving set of guidelines for coding agents across software projects.
-
-- Maintain a dedicated local folder and GitHub repository named `coding-agent-guide`.
-- Reference the guide from each agent's global instruction file:
-  - Claude Code: `~/.claude/CLAUDE.md`
-  - OpenAI Codex: `~/.codex/AGENTS.md`
 
 ## 1. Comprehensive user guides
 
-Develop and maintain detailed user guides alongside product development, at certail milestones upon request. And use its process as a way to review the code and re-think design.
+Develop and maintain detailed user guides alongside product development, at certain milestones upon request. And use its process as a way to review the code and re-think design.
 
 ### Coverage and workflows
 - Document end-to-end workflows for every relevant user role and usage scenario, from account registration to goal completion.
@@ -87,3 +76,8 @@ Maintain systematic records of:
 - Deferred improvements.
 
 *Placeholder: A unified management framework will be defined later.*
+
+## 7. UI design 
+
+Use clear and precise language throughout the user interface. Provide sufficient contextual instructions and tips to help users navigate the product and accomplish their goals. Try to make how to use our service (apps, website) self-explainatory.
+
