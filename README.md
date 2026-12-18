@@ -33,6 +33,8 @@ For specific tasks, see the triage section and docs referenced below.
 - [Development_Tools.md](Development_Tools.md): read before installing or proposing a development tool, and before using an account, credential, deployment or third-party service.
   
 - [EmailDomainSetup_Guidance.md](EmailDomainSetup_Guidance.md): setting up service/support email for a custom domain, including its DNS (Domain Name System) records.
+  
+- [TestingHandoff_Guidance.md](TestingHandoff_Guidance.md): testing a feature end to end when part of it needs the owner: the agent tests what it can, hands the owner a checklist page for the rest, then verifies on the backend.
 
 Rules for using the guides:
 
