@@ -30,6 +30,8 @@ Keep one test plan document in the project repository as the plan of record. Whe
 
 ### 3. Hand off only what needs a person
 
+**Before handing a step over, look for a tool that lets the agent check it**: the service's API or command-line tool, a connector (MCP) to the service, or a connector to the mailbox the test writes to. Reading what happened is usually safe, even in production. An action that sends a real message, moves real money or changes a live account uses the service's test or sandbox mode where one exists; otherwise it needs the owner's go-ahead or stays with the owner. Which tools and sign-ins exist is in each machine's record (`Development_Tools.md`). If a missing tool would remove a hand-off step, tell the owner which step and ask before installing it. Reading the owner's own mailbox or accounts needs the owner's go-ahead each time.
+
 A step goes to the owner only when one of these is true; say which one beside the step:
 
 - it needs the owner's identity or sign-in (an admin page, a dashboard, a mailbox);
